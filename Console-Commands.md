@@ -32,6 +32,12 @@ mp_weapon_vinson
 mp_weapon_pulse_lmg
 mp_weapon_wingman
 mp_weapon_semipistol
+mp_weapon_alternator_smg
+mp_weapon_hemlok_smg
+mp_weapon_rocket_launcher
+```
+_Aliases to the above weapons are also available:_
+```
 toolgun
 mozambique
 car
@@ -63,4 +69,7 @@ coldwar
 wingman
 p2011
 pistol
+alternator
+volt
+archer
 ```
