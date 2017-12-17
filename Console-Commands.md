@@ -31,6 +31,7 @@ mp_weapon_softball
 mp_weapon_vinson
 mp_weapon_pulse_lmg
 mp_weapon_wingman
+mp_weapon_semipistol
 toolgun
 mozambique
 car
@@ -60,4 +61,6 @@ softball
 flatline
 coldwar
 wingman
+p2011
+pistol
 ```
