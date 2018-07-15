@@ -1,0 +1,1 @@
+The mod definition file tells the Icepick important information about your mod, such as it's name, what it does, and how to load your mod files into the game. The mod definition file needs to be added if you are going to upload your mod to Titanfall Mods.
