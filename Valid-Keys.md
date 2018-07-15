@@ -1,3 +1,5 @@
+This is a list of keys that can be used with Squirrel functions that use a key enum, such as `RegisterButtonPressedCallback`.
+
 ```
 KEY_0
 KEY_1
