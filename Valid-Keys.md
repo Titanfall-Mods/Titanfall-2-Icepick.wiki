@@ -1,5 +1,5 @@
 This is a list of keys that can be used with Squirrel functions that use a key enum, such as `RegisterButtonPressedCallback`.
-
+## Keys
 ```
 KEY_0
 KEY_1
@@ -146,4 +146,19 @@ ANALOG_RIGHT_X
 ANALOG_RIGHT_Y
 ANALOG_L_TRIGGER
 ANALOG_R_TRIGGER
+```
+## Example Usage
+```
+global function MyScript_Init
+
+void function MyScript_Init()
+{
+	RegisterButtonPressedCallback( KEY_P, KeyPress_PrintToConsole );
+}
+
+void function KeyPress_PrintToConsole( var button )
+{
+	printt( "Pressed button", button );
+}
+
 ```
