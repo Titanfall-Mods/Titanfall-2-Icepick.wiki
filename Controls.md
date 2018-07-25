@@ -1,4 +1,4 @@
-These are the controls and shortcuts for the Icepick in game.
+Most controls can be rebound from the in-game options menu, so take a look at them once you start playing. Only the controls that can't be rebound are listed here for reference.
 
 ### Icepick
 * **Tab:** Toggle Spawnmenu
@@ -6,12 +6,8 @@ These are the controls and shortcuts for the Icepick in game.
 * **Home:** Toggle Edit Mode (Also available from Spawnmenu Options)
 
 ### Toolgun
-* **Right Click (Hold):** Grab prop
 * While grabbing prop:
-    * **E:** Rotate prop using mouse
-    * **E + Left Shift:** Snap rotate prop using mouse
     * **NumPad 5:** Reset prop rotation
     * **NumPad 8/2:** Adjust prop pitch
     * **NumPad 4/6:** Adjust prop yaw
     * **NumPad 7/9:** Adjust prop roll
-* **Backspace:** Undo last prop spawn
