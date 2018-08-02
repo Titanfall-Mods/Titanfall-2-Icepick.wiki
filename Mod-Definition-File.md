@@ -1,4 +1,4 @@
-The mod definition file tells the Icepick important information about your mod, such as it's name, what it does, and how to load your mod files into the game. The mod definition file needs to be added if you are going to upload your mod to Titanfall Mods.
+The mod definition file tells the Icepick important information about your mod, such as it's name, what it does, and how to load your mod files into the game. The mod definition file needs to be added and set up with an ApiId if you are going to upload your mod to [Titanfall Mods](https://titanfallmods.com/).
 
 ## mod.json
 
@@ -12,7 +12,7 @@ These are the available keys to use for your mod.json file to change how it is l
 
 |Key|Description|Required|
 |---|-----------|--------|
-|ApiId|Your unique mod identifier, used to check for updates with the TitanfallMods server.|Yes|
+|ApiId|Your unique mod identifier, used to check for updates with the Titanfall Mods server.|Yes|
 |Name|Sets the name of your mod in the Icepick launcher.|Yes|
 |Description|Sets the subtitle of mod in the Icepick launcher.|Yes|
 |Authors|An array of strings detailing who made the mod.|No|
@@ -32,6 +32,18 @@ Each custom script must be a new json object in the array.
 |RunOn|An rson string of which contexts to run the script in. eg. `CLIENT || SERVER` (Client or Server)|Yes|
 |ClientCallback|The name of the function to load if loading on the Client context. eg. `Toolgun_Client_Init`|If RunOn specifies CLIENT|
 |ServerCallback|The name of the function to load if loading on the Server context. eg. `Toolgun_Server_Init`|If RunOn specifies SERVER|
+
+## ApiId
+
+An ApiId allows you to upload your mod to [Titanfall Mods](https://titanfallmods.com/) for others to download it, and allows the launcher to check for updates to your mod so that users can always get the latest version!  
+
+To get an ApiId for your mod, follow the instructions below.
+
+- You will need to first sign in to [Titanfall Mods](https://titanfallmods.com/).
+- Go to the [Dashboard](https://titanfallmods.com/dashboard) and create a mod.
+- Choose to Edit the mod in the Dashboard, and you will see the mods ApiId listed under _Mod Info_. 
+- Copy the ApiId into your mod.json as ApiId. `"ApiId" : "xxxxxxxxxxxxxxxxx"`
+- Your mod is now setup with the Titanfall Mods server!
 
 ## Example
 
