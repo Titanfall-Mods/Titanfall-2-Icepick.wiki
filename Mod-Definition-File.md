@@ -29,9 +29,24 @@ Each custom script must be a new json object in the array.
 |Key|Description|Required|
 |---|-----------|--------|
 |Path|Path to the script file to load, relative to your mods path.|Yes|
-|RunOn|An rson string of which contexts to run the script in. eg. `CLIENT || SERVER` (Client or Server)|Yes|
+|RunOn|An rson string of which contexts to run the script in. eg. `CLIENT`|Yes|
 |ClientCallback|The name of the function to load if loading on the Client context. eg. `Toolgun_Client_Init`|If RunOn specifies CLIENT|
 |ServerCallback|The name of the function to load if loading on the Server context. eg. `Toolgun_Server_Init`|If RunOn specifies SERVER|
+
+### RunOn
+
+This section tells the Icepick how to load your script and which contexts to load it in. It uses the same format used in scripts.rson (if you are familiar with that.) Available contexts are:
+- `CLIENT` Load on Client.
+- `SERVER` Load on Server.
+- `UI` Load on Client user-interface.
+- `SP` Load in Singleplayer only.
+- `MP` Load in Multiplayer only. This is useless for custom scripts as multiplayer is unavailable while using the Icepick.
+
+You are able to combine multiple contexts using boolean logic operators ( `||`, `&&`, `(`, and `)` ) to load a single script across multiple contexts. Examples:
+- `SERVER` Load on just the server.
+- `CLIENT || SERVER` Load on Client or Server (will be loaded by both Client and the Server.)
+- `SP && CLIENT` Load on the Client in Singleplayer only.
+- `SP && (CLIENT || SERVER)` Load on the Client or Server in Singleplayer only.
 
 ## ApiId
 
